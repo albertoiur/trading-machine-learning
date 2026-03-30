@@ -64,3 +64,4 @@ Em seguida o sistema:
 - Os resultados do backtest dependem do período e dos ativos; métricas negativas num período de teste são possíveis e indicam necessidade de ajuste de parâmetros ou de features.
 - O código está preparado para expansão: LSTM, ranking cross-sectional e reinforcement learning podem ser integrados nos mesmos módulos.
 # trading-machine-learning
+# trading-machine-learning
